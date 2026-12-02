@@ -1,8 +1,91 @@
+
+
 body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #292044, #7654a8);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
 }
 
-a {
-  color: #00B7FF;
+
+.container {
+    width: 85%;
+    max-width: 750px;
+    text-align: center;
+    padding: 40px 25px;
 }
+
+h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+
+.container > p {
+    color: #e2d9f0;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+
+.quote-box {
+    background: white;
+    padding: 45px 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+
+.quote-box h2 {
+    color: #39265f;
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+
+.quote-box p {
+    color: #78658f;
+    font-size: 17px;
+    margin-top: 25px;
+}
+
+
+button {
+    background-color: #a78bfa;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover {
+    background-color: #8b5cf6;
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .quote-box {
+        padding: 30px 20px;
+    }
+
+    .quote-box h2 {
+        font-size: 20px;
+    }
+}
+
